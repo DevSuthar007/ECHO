@@ -105,7 +105,7 @@ export default function AuthScreen() {
           </p>
 
           <h2 style={{ fontSize: "21px", marginTop: "34px" }}>
-            {mode === "login" ? "Welcome back" : "Create your account"}
+            {mode === "login" ? "Welcome" : "Create your account"}
           </h2>
 
           <p style={{ color: "#b8aa91", fontSize: "13px", marginTop: "8px" }}>
