@@ -24,36 +24,6 @@ export default function AuthScreen() {
   const [supabase] = useState(() => createClient());
 
   const isLogin = mode === "login";
-  async function handleForgotPassword() {
-  setError("");
-  setMessage("");
-
-  if (!email.trim()) {
-    setError("Please enter your email address first.");
-    return;
-  }
-
-  setLoading(true);
-
-  try {
-    const { error } = await supabase.auth.resetPasswordForEmail(
-      email.trim(),
-      {
-       redirectTo: "https://echo-memory-ai.vercel.app/reset-password",
-      }
-    );
-
-    if (error) throw error;
-
-    setMessage("Password reset link sent! Check your email.");
-  } catch (err) {
-    setError(
-      err instanceof Error ? err.message : "Unable to send reset link."
-    );
-  } finally {
-    setLoading(false);
-  }
-}
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
   e.preventDefault();
@@ -348,16 +318,6 @@ export default function AuthScreen() {
                 <span>Google</span>
                 <ArrowRight size={18} />
               </button>
-              {isLogin && (
-  <div className="forgot-password">
-    <button
-      type="button"
-      onClick={handleForgotPassword}
-    >
-      Forgot password?
-    </button>
-  </div>
-)}
                
               <p className="switch-mode">
                 {isLogin ? "New to ECHO?" : "Already have an account?"}
@@ -992,33 +952,13 @@ export default function AuthScreen() {
           font-size: 14px;
           margin: 35px 0 39px;
         }
-          .forgot-password {
+           {
   display: flex !important;
   justify-content: flex-end;
   margin: 12px 0 18px;
   position: relative;
   z-index: 10;
 }
-
-.forgot-password button {
-  background: transparent;
-  border: none;
-  color: #b8d68a;
-  font-size: 13px;
-  cursor: pointer;
-  font-family: inherit;
-}
-
-        .switch-mode button {
-          border: none;
-          background: none;
-          color: #c5f36a;
-          font-size: 14px;
-          font-weight: 700;
-          cursor: pointer;
-          margin-left: 8px;
-        }
-
         .switch-mode button:hover {
           text-decoration: underline;
         }
