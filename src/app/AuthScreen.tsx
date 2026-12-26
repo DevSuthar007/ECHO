@@ -348,7 +348,7 @@ export default function AuthScreen() {
                 <span>Google</span>
                 <ArrowRight size={18} />
               </button>
-              {isLogin && (
+               {isLogin && (
   <div className="forgot-password">
     <button
       type="button"
@@ -358,7 +358,6 @@ export default function AuthScreen() {
     </button>
   </div>
 )}
-
               <p className="switch-mode">
                 {isLogin ? "New to ECHO?" : "Already have an account?"}
                 <button
@@ -992,6 +991,22 @@ export default function AuthScreen() {
           font-size: 14px;
           margin: 35px 0 39px;
         }
+          .forgot-password {
+  display: flex !important;
+  justify-content: flex-end;
+  margin: 12px 0 18px;
+  position: relative;
+  z-index: 10;
+}
+
+.forgot-password button {
+  background: transparent;
+  border: none;
+  color: #b8d68a;
+  font-size: 13px;
+  cursor: pointer;
+  font-family: inherit;
+}
 
         .switch-mode button {
           border: none;
