@@ -52,7 +52,7 @@ import {
 /* Types & static configuration                                       */
 /* ------------------------------------------------------------------ */
 
-type Kind = "document" | "photo" | "note" | "voice" | "link";
+type Kind = "document" | "photo" | "note" | "link";
 type View = "overview" | "universe" | "memories" | "ask";
 type Filter = Kind | "all";
 type Origin = "preview" | "session" | "file";
@@ -82,17 +82,15 @@ const KINDS: Record<Kind, { label: string; plural: string; Icon: LucideIcon; blu
   document: { label: "Document", plural: "Documents", Icon: FileText, blurb: "PDFs, résumés and research material." },
   photo: { label: "Photo", plural: "Photos", Icon: ImageIcon, blurb: "Screenshots and personal images." },
   note: { label: "Note", plural: "Notes", Icon: StickyNote, blurb: "Ideas, drafts and project thinking." },
-  voice: { label: "Voice", plural: "Voice", Icon: Mic, blurb: "Spoken thoughts and recordings." },
   link: { label: "Link", plural: "Links", Icon: Link2, blurb: "Pages and references worth keeping." },
 };
 
-const KIND_ORDER: Kind[] = ["document", "photo", "note", "voice", "link"];
+const KIND_ORDER: Kind[] = ["document", "photo", "note", "link"];
 
 const BAR_TONES: Record<Kind, string> = {
   document: "#D8C7A8",
   photo: "#BFAE8F",
   note: "#A69A85",
-  voice: "#8A7F6C",
   link: "#6E6455",
 };
 
@@ -293,7 +291,6 @@ function inferFile(file: File): { kind: Kind; tag: string } {
   if (file.type.startsWith("image/")) {
     return { kind: "photo", tag: /screenshot|screen shot/.test(name) ? "Screenshot" : "Personal" };
   }
-  if (file.type.startsWith("audio/")) return { kind: "voice", tag: "Voice" };
   if (file.type === "application/pdf" || name.endsWith(".pdf")) {
     return { kind: "document", tag: /resume|résumé|cv/.test(name) ? "Resume" : "PDF" };
   }
@@ -310,7 +307,7 @@ function originLabel(origin: Origin): string {
 
 function mapDatabaseMemory(row: any): Memory {
   const rawKind = row.memory_type as string;
-  const kind: Kind = rawKind === "document" || rawKind === "photo" || rawKind === "voice" || rawKind === "link"
+  const kind: Kind = rawKind === "document" || rawKind === "photo" || rawKind === "link"
     ? rawKind
     : "note";
   const metadata = row.metadata && typeof row.metadata === "object" ? row.metadata : {};
@@ -1711,7 +1708,7 @@ const handleRetryProcessing = async (memoryId: string) => {
   };
 
   const kindCounts = useMemo(() => {
-    const out: Record<Kind, number> = { document: 0, photo: 0, note: 0, voice: 0, link: 0 };
+    const out: Record<Kind, number> = { document: 0, photo: 0, note: 0, link: 0 };
     memories.forEach((m) => {
       out[m.kind] += 1;
     });

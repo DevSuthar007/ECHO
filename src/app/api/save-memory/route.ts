@@ -52,7 +52,6 @@ export async function POST(request: Request) {
       "note",
       "document",
       "photo",
-      "voice",
       "link",
       "other",
     ];
