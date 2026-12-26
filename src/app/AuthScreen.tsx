@@ -348,7 +348,7 @@ export default function AuthScreen() {
                 <span>Google</span>
                 <ArrowRight size={18} />
               </button>
-               {isLogin && (
+              {isLogin && (
   <div className="forgot-password">
     <button
       type="button"
@@ -358,6 +358,7 @@ export default function AuthScreen() {
     </button>
   </div>
 )}
+               
               <p className="switch-mode">
                 {isLogin ? "New to ECHO?" : "Already have an account?"}
                 <button
