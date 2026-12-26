@@ -190,7 +190,6 @@ const GRAPH_SPEC: {
       { id: "projects", label: "Projects", tag: "Project", blurb: "Plans, checklists and work in progress." },
     ],
   },
-  { id: "voice", label: "Voice Notes", kind: "voice", blurb: "Thoughts you spoke instead of typed.", children: [] },
   { id: "links", label: "Saved Links", kind: "link", blurb: "Pages and references you chose to keep.", children: [] },
 ];
 
