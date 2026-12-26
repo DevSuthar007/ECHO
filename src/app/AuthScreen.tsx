@@ -39,7 +39,7 @@ export default function AuthScreen() {
     const { error } = await supabase.auth.resetPasswordForEmail(
       email.trim(),
       {
-       redirectTo: "https://echo-memory-l1k0fs2yq-devsuthar110607-8194s-projects.vercel.app/reset-password",
+       redirectTo: "https://echo-memory-ai.vercel.app/reset-password",
       }
     );
 
