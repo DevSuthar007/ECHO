@@ -128,10 +128,7 @@ Your knowledge becomes searchable. Your memories become connected.
 
 ### Your memories. One intelligent space.
 
-[![LAUNCH ECHO](https://img.shields.io/badge/OPEN_ECHO-EXPERIENCE_THE_LIVE_APP-C5F36A?style=for-the-badge&labelColor=101010)](https://echo-memory-ai.vercel.app)
-
 **Live Application:** [echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)
-
 ---
 
 ## 💻 RUN LOCALLY
