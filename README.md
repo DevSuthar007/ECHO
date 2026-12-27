@@ -1,24 +1,26 @@
 # E C H O
 
-\<h3 align="center">Your Second Brain. Reimagined.\</h3>
+### Your Second Brain. Reimagined.
 
-\<p align="center">   \<strong>Don't just store information. Build a memory that understands it.\</strong> \</p>
+**Don't just store information. Build a memory that understands it.**
 
-\<p align="center">   An AI-powered personal memory system that transforms scattered information into connected, searchable knowledge. \</p>
+An AI-powered personal memory system that transforms scattered information into connected, searchable knowledge.
 
-\<p align="center">
-&#x20; \<a href="[https://echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/✦\_EXPLORE_ECHO-LAUNCH_LIVE_DEMO-C5F36A?style=for-the-badge&labelColor=101010](https://img.shields.io/badge/✦_EXPLORE_ECHO-LAUNCH_LIVE_DEMO-C5F36A?style=for-the-badge\&labelColor=101010)" alt="Explore ECHO Live Demo"/>
-&#x20; \</a>
-\</p>
+[![EXPLORE ECHO](https://img.shields.io/badge/EXPLORE_ECHO-LAUNCH_LIVE_DEMO-C5F36A?style=for-the-badge&labelColor=101010)](https://echo-memory-ai.vercel.app)
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-16-FFFFFF?style=flat-square&logo=next.js&logoColor=black](https://img.shields.io/badge/Next.js-16-FFFFFF?style=flat-square\&logo=next.js\&logoColor=black)" alt="Next.js"/>
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Ready-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" alt="TypeScript"/>
-&#x20; \<img src="[https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square\&logo=supabase\&logoColor=white)" alt="Supabase"/>
-&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat-square\&logo=googlegemini\&logoColor=white)" alt="Gemini"/>
-&#x20; \<img src="[https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square\&logo=vercel)" alt="Vercel"/>
-\</p>
+![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
+![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=flat-square&logo=typescript)
+![Supabase](https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat-square&logo=googlegemini)
+![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel)
+
+---
+
+## ◈ INSIDE ECHO
+
+![ECHO Dashboard Preview](./screenshots/echo-dashboard.png)
+
+*Your personal memory space — connected, searchable, and intelligent.*
 
 ---
 
@@ -40,62 +42,52 @@ Your knowledge becomes searchable. Your memories become connected.
 
 ---
 
-## ✦ WHAT MAKES ECHO DIFFERENT
+## ✦ FEATURES
 
-| Capability                   | What it does                                                                 |
-| ---------------------------- | ---------------------------------------------------------------------------- |
-| 🧠 **AI Memory Search**      | Finds information through meaning, not just matching keywords.               |
-| ✨ **Ask ECHO**               | Ask questions in natural language and get answers from your saved knowledge. |
-| 📄 **Document Intelligence** | Extracts and processes document content for future retrieval.                |
-| 🕸️ **Memory Universe**      | Explore your memories through an interactive visual graph.                   |
-| 🔗 **Connected Memories**    | Build relationships between different pieces of information.                 |
-| 🔐 **Authentication**        | Email/password and Google sign-in with Supabase Auth.                        |
-| ☁️ **Cloud Storage**         | Store uploaded files using Supabase Storage.                                 |
-| 📂 **Memory Hub**            | Organize notes, documents, photos, and saved links.                          |
+| Feature | Description |
+|---|---|
+| 🧠 AI Memory Search | Find memories through meaning, not just keywords. |
+| ✨ Ask ECHO | Ask questions in natural language and get answers from saved knowledge. |
+| 📄 Document Intelligence | Process documents and retrieve information from their contents. |
+| 🕸️ Memory Universe | Explore memories through an interactive visual graph. |
+| 🔗 Connected Memories | Create relationships between different memories. |
+| 🔐 Authentication | Email/password and Google sign-in. |
+| ☁️ Cloud Storage | Store uploaded files using Supabase Storage. |
+| 📂 Memory Hub | Organize notes, documents, photos, and saved links. |
 
 ---
 
-## ◈ THE ENGINE BEHIND ECHO
-
-\<p align="center">
-&#x20; \<strong>From scattered information to intelligent retrieval.\</strong>
-\</p>
+## ◈ HOW IT WORKS
 
 ```text
-                 YOUR INFORMATION
-                        │
-                        ▼
-              ┌───────────────────┐
-              │    MEMORY INPUT   │
-              │   Notes / Files   │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │    PROCESSING     │
-              │ Text Extraction   │
-              │ Chunking           │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │   AI EMBEDDINGS   │
-              │   Google Gemini   │
-              └─────────┬─────────┘
-                        │
-                        ▼
-              ┌───────────────────┐
-              │   VECTOR MEMORY   │
-              │ Supabase + pgvector│
-              └─────────┬─────────┘
-                        │
-                 ┌──────┴──────┐
-                 ▼             ▼
-           SEMANTIC SEARCH   ASK ECHO
-                 │             │
-                 └──────┬──────┘
-                        ▼
-              INTELLIGENT RETRIEVAL
+             YOUR INFORMATION
+                    |
+                    v
+               MEMORY INPUT
+               Notes / Files
+                    |
+                    v
+                PROCESSING
+             Text Extraction
+                 Chunking
+                    |
+                    v
+              AI EMBEDDINGS
+              Google Gemini
+                    |
+                    v
+              VECTOR MEMORY
+           Supabase + pgvector
+                    |
+             +------+------+
+             |             |
+             v             v
+       SEMANTIC SEARCH   ASK ECHO
+             |             |
+             +------+------+
+                    |
+                    v
+          INTELLIGENT RETRIEVAL
 ```
 
 ---
@@ -103,7 +95,6 @@ Your knowledge becomes searchable. Your memories become connected.
 ## ⚡ TECHNOLOGY STACK
 
 **Frontend**
-
 - Next.js 16
 - React
 - TypeScript
@@ -111,7 +102,6 @@ Your knowledge becomes searchable. Your memories become connected.
 - Lucide Icons
 
 **Backend & Database**
-
 - Next.js API Routes
 - Supabase
 - PostgreSQL
@@ -120,14 +110,12 @@ Your knowledge becomes searchable. Your memories become connected.
 - Supabase Storage
 
 **AI & Intelligence**
-
 - Google Gemini API
 - Gemini Embeddings
 - Vector Similarity Search
 - Retrieval-Augmented Generation (RAG)
 
-**Deployment & Tools**
-
+**Deployment**
 - Vercel
 - GitHub
 
@@ -138,7 +126,7 @@ Your knowledge becomes searchable. Your memories become connected.
 - Semantic retrieval using vector embeddings.
 - 768-dimensional Gemini embedding vectors.
 - Document text extraction and processing.
-- AI responses grounded in retrieved memory.
+- AI responses grounded in retrieved memories.
 - User-specific authentication and data access.
 - Cloud-based file storage.
 - Interactive graph-based memory exploration.
@@ -147,17 +135,11 @@ Your knowledge becomes searchable. Your memories become connected.
 
 ## 🚀 EXPERIENCE ECHO
 
-\<p align="center">
-&#x20; \<a href="[https://echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)">
-&#x20;   \<img src="[https://img.shields.io/badge/OPEN_ECHO\_↗-EXPERIENCE_THE_LIVE_APP-C5F36A?style=for-the-badge&labelColor=101010](https://img.shields.io/badge/OPEN_ECHO_↗-EXPERIENCE_THE_LIVE_APP-C5F36A?style=for-the-badge\&labelColor=101010)" alt="Launch ECHO"/>
-&#x20; \</a>
-\</p>
+### Your memories. One intelligent space.
 
-\<p align="center">
-&#x20; \<a href="[https://echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)">Live Application\</a>
-&#x20; \&nbsp; · \&nbsp;
-&#x20; \<a href="[https://github.com/DevSuthar007/ECHO](https://github.com/DevSuthar007/ECHO)">GitHub Repository\</a>
-\</p>
+[![LAUNCH ECHO](https://img.shields.io/badge/OPEN_ECHO-EXPERIENCE_THE_LIVE_APP-C5F36A?style=for-the-badge&labelColor=101010)](https://echo-memory-ai.vercel.app)
+
+**Live Application:** [echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)
 
 ---
 
@@ -178,7 +160,7 @@ npm install
 
 **3. Configure environment variables**
 
-Create `.env.local` in the project root:
+Create a `.env.local` file in the project root:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
@@ -192,7 +174,7 @@ GEMINI_API_KEY=your_gemini_api_key
 npm run dev
 ```
 
-Visit `http://localhost:3000`.
+Open http://localhost:3000 in your browser.
 
 ---
 
@@ -206,14 +188,10 @@ ECHO explores that possibility — turning personal information from scattered f
 
 ---
 
-\<p align="center">
-&#x20; \<strong>E C H O\</strong>
-&#x20; \<br/>
-&#x20; \<sub>Remember everything. Find anything.\</sub>
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)">LIVE DEMO\</a>
-&#x20; \&nbsp; · \&nbsp;
-&#x20; \<a href="[https://github.com/DevSuthar007/ECHO](https://github.com/DevSuthar007/ECHO)">SOURCE CODE\</a>
-&#x20; \<br/>\<br/>
-&#x20; \<sub>Built with curiosity, engineering, and AI.\</sub>
-\</p>
+### E C H O
+
+**Remember everything. Find anything.**
+
+[Live Demo](https://echo-memory-ai.vercel.app) · [Source Code](https://github.com/DevSuthar007/ECHO)
+
+*Built with curiosity, engineering, and AI.*
