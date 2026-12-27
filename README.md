@@ -6,15 +6,6 @@
 
 An AI-powered personal memory system that transforms scattered information into connected, searchable knowledge.
 
-[![EXPLORE ECHO](https://img.shields.io/badge/EXPLORE_ECHO-LAUNCH_LIVE_DEMO-C5F36A?style=for-the-badge&labelColor=101010)](https://echo-memory-ai.vercel.app)
-
-![Next.js](https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=next.js)
-![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6?style=flat-square&logo=typescript)
-![Supabase](https://img.shields.io/badge/Supabase-Backend-3FCF8E?style=flat-square&logo=supabase)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-AI-8E75B2?style=flat-square&logo=googlegemini)
-![Vercel](https://img.shields.io/badge/Vercel-Deployed-black?style=flat-square&logo=vercel)
-
----
 
 ## ◈ INSIDE ECHO
 <img width="1867" height="912" alt="image" src="https://github.com/user-attachments/assets/dd0d07ce-0fb6-4711-a767-9e3f0353ffdb" />
