@@ -1,4 +1,3 @@
-
 "use client";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
@@ -322,15 +321,16 @@ export default function AuthScreen() {
               <p className="switch-mode">
                 {isLogin ? "New to ECHO?" : "Already have an account?"}
                 <button
-                  type="button"
-                  onClick={() => {
-                    setMode(isLogin ? "signup" : "login");
-                    setError("");
-                    setMessage("");
-                  }}
-                >
-                  {isLogin ? "Create account" : "Sign in"}
-                </button>
+  type="button"
+  className="mode-switch-button"
+  onClick={() => {
+    setMode(isLogin ? "signup" : "login");
+    setError("");
+    setMessage("");
+  }}
+>
+  {isLogin ? "Create account" : "Sign in"}
+</button>
               </p>
 
               <div className="card-footer">
@@ -946,22 +946,44 @@ export default function AuthScreen() {
           color: #4285f4;
         }
 
-        .switch-mode {
-          text-align: center;
-          color: #9ca69b;
-          font-size: 14px;
-          margin: 35px 0 39px;
-        }
-           {
-  display: flex !important;
-  justify-content: flex-end;
-  margin: 12px 0 18px;
-  position: relative;
-  z-index: 10;
+       .switch-mode {
+  text-align: center;
+  color: #9ca69b;
+  font-size: 14px;
+  margin: 35px 0 39px;
 }
-        .switch-mode button:hover {
-          text-decoration: underline;
-        }
+
+.switch-mode .mode-switch-button {
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  display: inline !important;
+  margin-left: 6px !important;
+  padding: 0 !important;
+  border: none !important;
+  outline: none;
+  border-radius: 0 !important;
+  background: none !important;
+  background-color: transparent !important;
+  color: #c5f36a !important;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: none !important;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.switch-mode .mode-switch-button:hover {
+  background: none !important;
+  background-color: transparent !important;
+  color: #d3ff7d !important;
+  text-decoration: underline;
+}
+
+.switch-mode .mode-switch-button:focus-visible {
+  outline: 1px solid #c5f36a;
+  outline-offset: 4px;
+}
 
         .card-footer {
           border-top: 1px solid rgba(210, 220, 195, 0.13);

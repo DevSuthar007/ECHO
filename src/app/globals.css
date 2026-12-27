@@ -963,3 +963,66 @@ html, body {
     transform: none;
   }
 }
+/* Auth page — Sign in / Sign up switch */
+
+.switch-mode {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 24px;
+  color: #92969C;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.mode-switch-button {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  outline: none;
+  border-radius: 0;
+  color: #C8F169 !important;
+  background: transparent !important;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color .25s ease, text-shadow .25s ease;
+}
+
+.mode-switch-button:hover {
+  color: #D8FF8D !important;
+  background: transparent !important;
+  text-shadow: 0 0 12px rgba(200,241,105,.25);
+}
+
+.mode-switch-button:focus-visible {
+  outline: 2px solid #C8F169 !important;
+  outline-offset: 4px;
+}
+/* FORCE FIX — Auth mode switch button */
+
+p.switch-mode button.mode-switch-button {
+  all: unset !important;
+  display: inline-block !important;
+  margin-left: 5px !important;
+  padding: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: #C8F169 !important;
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: 600 !important;
+  line-height: inherit !important;
+  cursor: pointer !important;
+  transition: color .2s ease, text-shadow .2s ease !important;
+}
+
+p.switch-mode button.mode-switch-button:hover {
+  color: #D8FF8D !important;
+  background: transparent !important;
+  text-shadow: 0 0 12px rgba(200,241,105,.3) !important;
+}
