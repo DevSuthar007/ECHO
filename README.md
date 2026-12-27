@@ -8,6 +8,12 @@
 
 An AI-powered personal memory system that transforms scattered information into connected, searchable knowledge.
 
+## 🚀 EXPERIENCE ECHO
+
+### Your memories. One intelligent space.
+
+**Live Application:** [echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)
+---
 
 ## ◈ INSIDE ECHO
 <img width="1867" height="912" alt="image" src="https://github.com/user-attachments/assets/dd0d07ce-0fb6-4711-a767-9e3f0353ffdb" />
@@ -124,13 +130,6 @@ Your knowledge becomes searchable. Your memories become connected.
 - Cloud-based file storage.
 - Interactive graph-based memory exploration.
 
----
-
-## 🚀 EXPERIENCE ECHO
-
-### Your memories. One intelligent space.
-
-**Live Application:** [echo-memory-ai.vercel.app](https://echo-memory-ai.vercel.app)
 ---
 
 ## 💻 RUN LOCALLY
