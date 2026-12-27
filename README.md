@@ -17,8 +17,8 @@ An AI-powered personal memory system that transforms scattered information into 
 ---
 
 ## ◈ INSIDE ECHO
+<img width="1867" height="912" alt="image" src="https://github.com/user-attachments/assets/dd0d07ce-0fb6-4711-a767-9e3f0353ffdb" />
 
-![ECHO Dashboard Preview](./screenshots/echo-dashboard.png)
 
 *Your personal memory space — connected, searchable, and intelligent.*
 
