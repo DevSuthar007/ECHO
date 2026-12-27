@@ -1,4 +1,6 @@
-# E C H O
+# ◈ E C H O
+
+### Your Second Brain. Reimagined.
 
 ### Your Second Brain. Reimagined.
 
