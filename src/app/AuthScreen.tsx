@@ -77,26 +77,26 @@ export default function AuthScreen() {
 }
 
   async function handleGoogleAuth() {
-    setError("");
-    setMessage("");
-    setLoading(true);
+  setError("");
+  setMessage("");
+  setLoading(true);
 
-    try {
-      const { error } = await supabase.auth.signInWithOAuth({
-        provider: "google",
-        options: {
-          redirectTo: window.location.origin,
-        },
-      });
+  try {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: {
+        redirectTo: `${window.location.origin}/auth/callback`,
+      },
+    });
 
-      if (error) throw error;
-    } catch (err) {
-      setError(
-        err instanceof Error ? err.message : "Google authentication failed."
-      );
-      setLoading(false);
-    }
+    if (error) throw error;
+  } catch (err) {
+    setError(
+      err instanceof Error ? err.message : "Google authentication failed."
+    );
+    setLoading(false);
   }
+}
 
   return (
     <main className="auth-page">
